@@ -1,0 +1,23 @@
+---
+ENABLE_LINTERS:
+  - PYTHON_RUFF
+  - PYTHON_RUFF_FORMAT
+  - JAVASCRIPT_ES
+  - JSON_PRETTIER
+  - YAML_YAMLLINT
+  - MARKDOWN_MARKDOWNLINT
+  - DOCKERFILE_HADOLINT
+  - BASH_SHELLCHECK
+
+  VALIDATE_ALL_CODEBASE: true
+  SHOW_ELAPSED_TIME: true
+  PIRNT_ALPACA: false
+
+  EXCLUDED_DIRECTORIES:
+  - .git
+  - node_modules
+  - .venv
+  - venv
+  - dist
+  - build
+  - megalinter-reports
